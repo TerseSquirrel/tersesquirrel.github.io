@@ -2,29 +2,67 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terse Squirrel</title>
+  <meta name="description" content="One nutty developer. Don't underestimate the power of a squirrel on a mission.">
+  <meta property="og:title" content="Terse Squirrel">
+  <meta property="og:description" content="One nutty developer.">
+  <meta property="og:image" content="https://tersesquirrel.com/images/terse_squirrel.png">
 
   <style>
     body {
       background-color: #008F00;
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      color: #fff;
     }
 
     .container {
       display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
-      height: 100vh;
+      min-height: 100vh;
+      gap: 1rem;
+      padding: 1rem;
+      box-sizing: border-box;
+      text-align: center;
     }
     img {
       max-width: 100%;
-      max-height: 100vh;
+      max-height: 60vh;
       object-fit: contain;
+    }
+    .bio {
+      font-size: 1.25rem;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.25rem;
+    }
+    nav a {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+    }
+    nav a:hover {
+      border-bottom-color: #fff;
     }
   </style>
 </head>
 <body>
   <div class="container">
     <img src="images/terse_squirrel.png" alt="Terse Squirrel Logo">
+    <p class="bio">One nutty developer.</p>
+    <nav>
+      <a href="https://x.com/TerseSqrlDev">X</a>
+      <a href="https://www.instagram.com/tersesquirrel">Instagram</a>
+      <a href="https://github.com/TerseSquirrel">GitHub</a>
+    </nav>
   </div>
 </body>
 </html>
