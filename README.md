@@ -1,1 +1,1 @@
-Landing page for [TerseSquirrel.com](TerseSquirrel.com)
+Landing page for [TerseSquirrel.com](https://TerseSquirrel.com)
