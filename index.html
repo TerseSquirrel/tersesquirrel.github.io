@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Terse Squirrel</title>
-  <meta name="description" content="One nutty developer. Don't underestimate the power of a squirrel on a mission.">
+  <meta name="description" content="Don't underestimate the power of a squirrel on a mission.">
   <meta property="og:title" content="Terse Squirrel">
-  <meta property="og:description" content="One nutty developer.">
+  <meta property="og:description" content="Don&#39;t underestimate the power of a squirrel on a mission.">
   <meta property="og:image" content="https://tersesquirrel.com/images/terse_squirrel.png">
 
   <style>
@@ -39,9 +39,16 @@
     }
     nav {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    nav .row {
+      display: flex;
+      flex-wrap: nowrap;
       justify-content: center;
-      gap: 1.25rem;
+      gap: clamp(0.6rem, 3.5vw, 1.25rem);
+      font-size: clamp(0.85rem, 4.2vw, 1rem);
     }
     nav a {
       color: #fff;
@@ -65,16 +72,22 @@
 <body>
   <div class="container">
     <img src="images/terse_squirrel.png" alt="Terse Squirrel Logo">
-    <p class="bio">One nutty developer.</p>
+    <p class="bio">Don&#39;t underestimate the power of a squirrel on a mission.</p>
     <nav>
-      <a href="https://x.com/TerseSqrlDev">X.com</a>
-      <a href="https://www.instagram.com/tersesquirrel">Instagram</a>
-      <a href="https://www.facebook.com/TerseSquirrel">Facebook</a>
-      <a href="https://www.youtube.com/@TerseSquirrel">YouTube</a>
-      <a href="https://www.twitch.tv/tersesquirreltv">Twitch</a>
-      <a href="https://github.com/TerseSquirrel">GitHub</a>
-      <a href="https://www.linkedin.com/company/tersesquirrel">LinkedIn</a>
-      <a href="https://discord.gg/RwV7j7SAgh">Discord</a>
+      <div class="row">
+        <a href="https://x.com/TerseSqrlDev">X.com</a>
+        <a href="https://www.instagram.com/tersesquirrel">Instagram</a>
+        <a href="https://www.facebook.com/TerseSquirrel">Facebook</a>
+        <a href="https://discord.gg/RwV7j7SAgh">Discord</a>
+      </div>
+      <div class="row">
+        <a href="https://www.youtube.com/@TerseSquirrel">YouTube</a>
+        <a href="https://www.twitch.tv/tersesquirreltv">Twitch</a>
+      </div>
+      <div class="row">
+        <a href="https://github.com/TerseSquirrel">GitHub</a>
+        <a href="https://www.linkedin.com/company/tersesquirrel">LinkedIn</a>
+      </div>
     </nav>
     <p class="founder">Founded by <a href="https://Achey.Net">Damon Achey</a> · <a href="https://x.com/damon_achey">X.com</a></p>
   </div>
